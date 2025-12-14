@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operation System</title>
+    <link rel="icon" type="image/x-icon" href="images/icons/fav.ico">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+    <script src="ai.js" defer></script>
+    
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <div class="controll-container">
+        <div class="controll">
+            <div class="controll-container-left">
+                <div class="time tooltip" data-tooltip="Time"></div>
+                <button class="ai-btn tooltip" data-tooltip="Artificial Intelligence">
+                    <i class="fa fa-meetup"></i>
+                    <p id="ai-welcome"></p>
+                </button>
+            </div>
+            <div class="controll-container-right">
+                <button class="setting-btn tooltip" data-tooltip="Setting">
+                    <i class="fa fa-cog"></i>
+                </button>
+                <button class="theme-btn tooltip" data-tooltip="Light Mode On">
+                    <!-- <i class="fa fa-moon-o"></i> -->
+                    <i class="fa fa-sun-o"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="app-library">
+        <h1 id="app-library-title">Apps</h1>
+        <button class="app-library-items" name="info">
+            <img src="images/icons/info.png" alt="info icon">
+            <p>Info</p>
+        </button>
+        <button class="app-library-items" name="map">
+            <img src="images/icons/map.png" alt="map icon">
+            <p>Map</p>
+        </button>
+    </div>
+
+    <div class="taskbar-container">
+        <div class="quickaccess">
+
+        </div>
+        <div class="taskbar">
+            <div class="taskbar-items-container">
+                <button class="power-btn">
+                    <img src="images/icons/windows.png" alt="icon">
+                </button>
+                <div class="power-container">
+                    <button class="power-items off-btn">
+                        <i class="fa fa-power-off"></i>
+                        <span>Close</span>
+                    </button>
+                    <button class="power-items refresh-btn">
+                        <i class="fa fa-refresh"></i>
+                        <span>Refresh</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="nothing">
+            
+        </div>
+    </div>
+
+    <!-- system apps -->
+    <div class="systemapp-container">
+        <div class="systemapp-container-2x">
+            <div class="systemapp setting-app">
+                <div class="setting-title">
+                    <i class="fa fa-cog"></i>
+                    <span>Setting</span>
+                </div>
+                <button class="setting-item" id="setting-bg">
+                    <img src="images/icons/background.png" alt="background">
+                    <p>Background</p>
+                </button>
+                <button class="setting-item" id="setting-about">
+                    <img src="images/icons/about.png" alt="about">
+                    <p>About</p>
+                </button>
+    
+                <div class="background-select-container">
+                    <button class="setting-title" id="bg-back">
+                        <i class="fa fa-chevron-left"></i>
+                        <span>Back</span>
+                    </button>
+                    <button class="bg-select-btn">
+                        <img src="images/backgrounds/light/bg1.webp" alt="bg">
+                    </button>
+                    <button class="bg-select-btn">
+                        <img src="images/backgrounds/dark/bg1.webp" alt="bg">
+                    </button>
+                </div>
+            </div>
+            <div class="systemapp ai-app">
+                <div class="ai-title">
+                    <div>
+                        <i class="fa fa-meetup"></i>
+                        <span>Maddox</span>
+                    </div>
+                    <div>
+                        <button id="new-chat">
+                            <i class="fa fa-edit"></i>
+                        </button>
+                        <button id="ai-tip">
+                            <i class="fa fa-question-circle"></i>
+                        </button>
+                        <button id="ai-hidden">
+                            <i>×</i>
+                        </button>
+                    </div>
+                </div>
+                <div class="ai-box">
+                    <div class="ai-chat">
+                        <div class="ai-respone" style="transform: translateY(0); opacity: 1;">
+                            Hey, How can I help you today?
+                            <!-- <div>
+                                <button class="ai-read" data-read="Hey, How can I help you today?">
+                                    <i class="fa fa-volume-up"></i>
+                                </button>
+                                <button>
+                                    <i class="fa fa-copy"></i>
+                                </button>
+                            </div> -->
+                        </div>
+                    </div>
+                    <div class="ai-input">
+                        <div class="ai-suggest">
+                            <button>Hi</button>
+                            <button>How are you</button>
+                            <button>What can you do</button>
+                            <button>How old are you</button>
+                        </div>
+                        <input type="text" placeholder="Enter your command">
+                        <button id="user-send">
+                            <span>Send</span>
+                            <i class="fa fa-send"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- black div when close the app -->
+    <div class="close-app"></div>
+    
+    <!-- Apps -->
+    <!-- App Info -->
+    <div class="application-container" id="info">
+        <div class="controll-center">
+            <button class="close-btn">
+                <i>×</i>
+            </button>
+            <button class="minimize-btn">
+                <i>-</i>
+            </button>
+        </div>
+        <iframe src="apps/info/index.html" frameborder="0"></iframe>
+    </div>
+    <!-- App Map -->
+    <div class="application-container" id="map">
+        <div class="controll-center">
+            <button class="close-btn">
+                <i>×</i>
+            </button>
+            <button class="minimize-btn">
+                <i>-</i>
+            </button>
+        </div>
+        <iframe src="apps/map/index.html" frameborder="0"></iframe>
+    </div>
+</body>
+</html>

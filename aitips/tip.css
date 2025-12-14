@@ -1,0 +1,129 @@
+/* this CSS was writen by MRTech */
+
+@font-face {
+    font-family: "Montserrat";
+    src: url(../fonts/Montserrat-VariableFont_wght.ttf);
+}
+
+@font-face {
+    font-family: "Montserrat-bold";
+    src: url(../fonts/Montserrat-Bold.ttf);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    outline: 0;
+}
+
+button {
+    border: none;
+    background-color: inherit;
+    color: inherit;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+a {
+    display: inline-block;
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+body {
+    font-family: "Montserrat";
+    height: 500vh;
+}
+
+.cover {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 50px;
+    width: 100%;
+    height: 100vh;
+    padding: 5em 10em;
+    background: linear-gradient(to right, #ff7e5f, #feb47b, #86a8e7, #91eac9);
+    background-size: 400% 400%;
+    overflow: hidden;
+    transition: background 8s ease;
+    animation: cover-animation 5s ease-in-out infinite;
+}
+
+.header {
+    position: sticky;
+    top: 20px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    padding: 10px 30px;
+    border-radius: 20px;
+    font-size: 20px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+.header-left {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+}
+
+.header-left > a {
+    padding: 5px 10px;
+    border-radius: 10px;
+    transition: 250ms;
+}
+
+.header-left > a:hover {
+    background-color: #f1f1f1;
+}
+
+.header-right > a {
+    background-color: #000;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+.welcome-box {
+    width: 100%;
+    height: 100%;
+}
+
+#welcome-text {
+    font-size: 80px;
+    font-family: "Montserrat-bold";
+    background: linear-gradient(to right, #91eac9, #86a8e7, #feb47b, #ff7e5f);
+    background-size: 400% 400%;
+
+    -webkit-background-clip: text;
+    color: transparent;
+
+    text-shadow: 0 4px 2px rgba(0, 0, 0, 0.1);
+    animation: cover-animation 5s ease-in-out infinite;
+}
+
+@keyframes cover-animation {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
